@@ -1,1 +1,3 @@
-"Hello DevOps from GitHub!"
+@echo off
+echo Hello DevOps from GitHub!
+
